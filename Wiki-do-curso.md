@@ -18,10 +18,10 @@ Intro Engenharia de Software - [Notas de aula Profa Claudia Melo](https://www.sl
 ### Montando o seu ambiente para começar a desenvolver em Python:
 * opção 1) post sobre Guia definitivo para organizar meu ambiente Python
 * opção 2) [tutorial passo a passo em vários sistemas operacionais](https://tutorial.djangogirls.org/pt/python_installation/) 
-* sobre ambiente virtual (o tal virtualenv): no começo da intro de instalação Django tem um bom tutorial > https://tutorial.djangogirls.org/pt/django_installation (mas não precisam aprender django agora)
+* sobre ambiente virtual (o tal virtualenv): [no começo da intro de instalação Django tem um bom tutorial](https://tutorial.djangogirls.org/pt/django_installation) (mas não precisam aprender django agora)
 
 ### Aprenda python
 * Aprendam as estruturas básicas de programação em Python:
-** [Introdução à Ciência da Computação com Python Parte 1](Introdução à Ciência da Computação com Python Parte 1) (Coursera, pelo meu orientador de doutorado, Prof. Fabio Kon, IME-USP) e [Parte 2](https://www.coursera.org/learn/ciencia-computacao-python-conceitos-2). 
+** [Introdução à Ciência da Computação com Python Parte 1](https://www.coursera.org/learn/ciencia-computacao-python-conceitos) (Coursera, pelo meu orientador de doutorado, Prof. Fabio Kon, IME-USP) e [Parte 2](https://www.coursera.org/learn/ciencia-computacao-python-conceitos-2). 
 ** Material de estudo (aberto) [indicado](https://penseallen.github.io/PensePython2e/) pelo Luciano Ramalho, autor do Fluent Python.
 ** Intro de python, [tutorial DjangoGirls](https://tutorial.djangogirls.org/pt/python_introduction)
