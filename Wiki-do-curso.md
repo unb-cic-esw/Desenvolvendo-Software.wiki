@@ -2,7 +2,7 @@
 ## Introdução a Engenharia de Software e Métodos Ágeis
 Intro Engenharia de Software - [Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/introduo-engenharia-de-software-89974033).
 
-Intro Programação Extrema (Extreme Programming - XP) - [Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/introduo-programao-extrema-extreme-programming-xp) 
+Intro Programação Extrema (Extreme Programming - XP) - [Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/introduo-programao-extrema-extreme-programming-xp). 
 
 * Manifesto ágil: http://agilemanifesto.org/iso/ptbr/ 
 * Princípios: http://agilemanifesto.org/iso/ptbr/principles.html 
@@ -11,10 +11,10 @@ Intro Programação Extrema (Extreme Programming - XP) - [Notas de aula Profa Cl
 * Lean Software Development: http://www.agilcoop.org.br/sites/ime.usp.br.agilcoop/files/sbqs-slides.pdf
 
 ## Requisitos ágeis
-[Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/requisitos-geis-parte-1)
+[Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/requisitos-geis-parte-1).
 
 ## Gerência de configuração
-[Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/gerncia-de-configurao-gil)
+[Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/gerncia-de-configurao-gil).
 
 ### Git
 * [Manual completo em português do Git](https://git-scm.com/book/pt-br/v1/)
