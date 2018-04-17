@@ -1,28 +1,13 @@
+
 # Tópicos 
-## Introdução a Engenharia de Software e Métodos Ágeis
-***
-Intro Engenharia de Software - [Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/introduo-engenharia-de-software-89974033).
+|Tópico| Conteúdo| Links interessantes | 
+|--|--|--|
+| Intro à **Engenharia de Software**| [Notas de aula](https://www.slideshare.net/hotpop/introduo-engenharia-de-software-89974033) | Livros: |
+|Intro **Métodos ágeis**|[Notas de aula](https://www.slideshare.net/hotpop/introduo-a-mtodos-geis)| Livros:|
+|Intro **Programação Extrema** (Extreme Programming - XP) |[Notas de aula](https://www.slideshare.net/hotpop/introduo-programao-extrema-extreme-programming-xp) | **Links úteis:** <ul><li>Manifesto ágil: http://agilemanifesto.org/iso/ptbr/</li><li>Princípios: http://agilemanifesto.org/iso/ptbr/principles.html</li><li>XP: http://www.extremeprogramming.org/rules.html</li><li>Scrum: https://www.scrum.org/Portals/0/Documents/Scrum%20Guides/2013/Scrum-Guide-Portuguese-BR.pdf</li><li>Lean Software Development: http://www.agilcoop.org.br/sites/ime.usp.br.agilcoop/files/sbqs-slides.pdf</li></ul>|
+|**Requisitos ágeis**|[Notas de aula](https://www.slideshare.net/hotpop/requisitos-geis-parte-1)||
+|**Gerência de configuração ágil**|[Notas de aula](https://www.slideshare.net/hotpop/gerncia-de-configurao-gil)|**Links úteis:** <ul><li>[Manual completo em português do Git](https://git-scm.com/book/pt-br/v1/)</li><li>[15 minutos aprendendo git](https://try.github.io/levels/1/challenges/1)</li><li>[Tutorial desenvolvido por seus colegas da FGA](https://github.com/fga-gpp-mds/A-Disciplina/wiki/Git)</li></ul>|
 
-Intro Métodos ágeis - [Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/introduo-a-mtodos-geis).
-
-Intro Programação Extrema (Extreme Programming - XP) - [Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/introduo-programao-extrema-extreme-programming-xp). 
-
-* Manifesto ágil: http://agilemanifesto.org/iso/ptbr/ 
-* Princípios: http://agilemanifesto.org/iso/ptbr/principles.html 
-* XP: http://www.extremeprogramming.org/rules.html 
-* Scrum: https://www.scrum.org/Portals/0/Documents/Scrum%20Guides/2013/Scrum-Guide-Portuguese-BR.pdf 
-* Lean Software Development: http://www.agilcoop.org.br/sites/ime.usp.br.agilcoop/files/sbqs-slides.pdf
-
-## Requisitos ágeis
-[Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/requisitos-geis-parte-1).
-
-## Gerência de configuração
-[Notas de aula Profa Claudia Melo](https://www.slideshare.net/hotpop/gerncia-de-configurao-gil).
-
-### Git
-* [Manual completo em português do Git](https://git-scm.com/book/pt-br/v1/)
-* [15 minutos aprendendo git](https://try.github.io/levels/1/challenges/1)
-* [Tutorial desenvolvido por seus colegas da FGA](https://github.com/fga-gpp-mds/A-Disciplina/wiki/Git)
 
 ## Python
 ### Montando o seu ambiente para começar a desenvolver em Python:
