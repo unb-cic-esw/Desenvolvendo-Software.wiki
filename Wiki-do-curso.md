@@ -17,6 +17,6 @@
 
 ### Aprenda python
 * Aprendam as estruturas básicas de programação em Python:
-** [Introdução à Ciência da Computação com Python Parte 1](https://www.coursera.org/learn/ciencia-computacao-python-conceitos) (Coursera, pelo meu orientador de doutorado, Prof. Fabio Kon, IME-USP) e [Parte 2](https://www.coursera.org/learn/ciencia-computacao-python-conceitos-2). 
-** Material de estudo (aberto) [indicado](https://penseallen.github.io/PensePython2e/) pelo Luciano Ramalho, autor do Fluent Python.
-** Intro de python, [tutorial DjangoGirls](https://tutorial.djangogirls.org/pt/python_introduction)
+   * [Introdução à Ciência da Computação com Python Parte 1](https://www.coursera.org/learn/ciencia-computacao-python-conceitos) (Coursera, pelo meu orientador de doutorado, Prof. Fabio Kon, IME-USP) e [Parte 2](https://www.coursera.org/learn/ciencia-computacao-python-conceitos-2). 
+   * Material de estudo (aberto) [indicado](https://penseallen.github.io/PensePython2e/) pelo Luciano Ramalho, autor do Fluent Python.
+   * Intro de python, [tutorial DjangoGirls](https://tutorial.djangogirls.org/pt/python_introduction)
