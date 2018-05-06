@@ -5,6 +5,8 @@ Sumário
 
 Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis para utilizar durante o desenvolvimento de softwares ágeis.
 
+* <b>Engenharia de Software</b>
+  * [Wiki do curso](wiki-do-curso)
 * <b>CI (Continuous integration)</b>
   * [O que é integração contínua?](ci)
   * [Travis](travis)
