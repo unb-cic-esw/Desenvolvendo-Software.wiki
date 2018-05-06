@@ -15,4 +15,4 @@ Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis 
   * [Heroku](heroku)
 * <b>API Rest</b>
   * [O que é API Rest?](api-rest)
-  * [Protocolo HTTP e requisições GET/POST](http-get-post)
+  * [Protocolo HTTP e requisições GET/POST](O-básico-sobre-o-protocolo-HTTP)
