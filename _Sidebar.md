@@ -6,3 +6,6 @@
 * <b>CD (Continuous deployment)</b>
   * [O que é deploy contínuo?](cd)
   * [Heroku](heroku)
+* <b>API Rest</b>
+  * [O que é API Rest?](api-rest)
+  * [Protocolo HTTP e requisições GET/POST](O-básico-sobre-o-protocolo-HTTP)
