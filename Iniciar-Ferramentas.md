@@ -41,10 +41,12 @@ $ pip install Flask
   - Instalar [heroku cli](https://devcenter.heroku.com/articles/heroku-cli)
   - Criar arquivo [Procfile](https://pastebin.com/S90WCu2h)
   - Adicionar todos alterações no repositório no git (git add)
+  - Criar arquivo teste de aplicação no heroku [test_heroku.py](https://pastebin.com/15KVGdv3) para verificar sucesso do objetivo após o próximo passo
   - Configurar heroku pelo terminal
 ```bash
 $ heroku login
 $ heroku apps:create appname
 $ git push heroku localbranch:master
 ```
-  - Criar arquivo teste de aplicação no heroku [test_heroku.py](https://pastebin.com/15KVGdv3) e verificar sucesso do objetivo 
+
+Sua aplicação estará servida na url https://appname.herokuapp.com/ com o conteúdo ```Hello World.``` na primeira página. Well done! :+1: 
