@@ -7,5 +7,6 @@
 * <b>API Rest</b>
   * [Protocolo HTTP e requisições GET/POST](o-básico-sobre-o-protocolo-HTTP)
   * [O que é API Rest?](api-rest)
-* <b>Guia de API Rest para servir Data Vis</b>
+* <b>Guia de API Rest para servir Data Viz</b>
   * [Iniciar ferramentas](iniciar-ferramentas)
+  * [API Rest para Data Viz](api-rest-para-data-viz)
