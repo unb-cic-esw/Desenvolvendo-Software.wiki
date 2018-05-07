@@ -7,9 +7,9 @@ Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis 
 
 * <b>Engenharia de Software</b>
   * [Wiki do curso](wiki-do-curso)
-* <b>CI (Continuous integration)</b>
-  * [O que é integração contínua?](ci)
-  * [Travis](travis)
+* <b>CI (Continuous integration)</b> 
+  * [O que é integração contínua?](ci) [TODO]
+  * [Travis](travis) [TODO]
 * <b>CD (Continuous deployment)</b>
   * [O que é deploy contínuo?](cd)
   * [Heroku](heroku)
