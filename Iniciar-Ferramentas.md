@@ -19,8 +19,8 @@ Ao final deste guia seremos capazes de criar uma API Rest de uma aplicação den
 ```bash
 $ pip install Flask
 ```
-  - Cria teste de um servidor simples de Flask usando unittest [test_flask.py](https://pastebin.com/5paSsA80)
-  - Cria servidor simples em Flask [main.py](https://pastebin.com/kMe6PECf)
+  - Criar arquivo teste de um servidor simples de Flask usando unittest : [test_flask.py](https://pastebin.com/5paSsA80)
+  - Criar servidor simples em Flask : [main.py](https://pastebin.com/kMe6PECf)
 
 ### GitHub/Travis/Heroku
 
@@ -46,4 +46,4 @@ $ heroku apps:create appname
 $ heroku git:remote -a appname
 $ git push heroku localbranch:master
 ```
-  - Cria arquivo teste de aplicação no heroku [test_heroku.py](https://pastebin.com/15KVGdv3)
+  - Criar arquivo teste de aplicação no heroku : [test_heroku.py](https://pastebin.com/15KVGdv3)
