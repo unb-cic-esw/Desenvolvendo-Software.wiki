@@ -33,7 +33,7 @@ $ pip install Flask
   - Adicionar os arquivos criados e dar push no repositório
 
 <p align="center>
-  <img src="https://i.imgur.com/VRgxeAR.png" heigh="100px"/>
+  <img src="https://i.imgur.com/VRgxeAR.png" height="100px" />
 </p>
 
 - Heroku
