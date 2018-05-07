@@ -43,7 +43,6 @@ $ pip install Flask
 ```bash
 $ heroku login
 $ heroku apps:create appname
-$ heroku git:remote -a appname
 $ git push heroku localbranch:master
 ```
   - Criar arquivo teste de aplicação no heroku : [test_heroku.py](https://pastebin.com/15KVGdv3)
