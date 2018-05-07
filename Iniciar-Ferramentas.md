@@ -1,6 +1,6 @@
 ### Objetivo
 
-Ao final deste guia seremos capazes de criar uma API Rest de uma aplicação dentro de um servidor remoto (gratuito) para servir dados para outra aplicação. Exemplo de integração sugerido pelo grupo de [Youtube data monitor](https://github.com/unb-cic-esw/youtube-data-monitor/issues/24).
+Ao final deste guia teremos um servidor simples em Python/Flask sendo executado um servidor remoto (Heroku).
 
 ### Ferramentas 
 
