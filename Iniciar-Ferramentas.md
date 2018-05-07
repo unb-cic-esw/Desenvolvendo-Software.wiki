@@ -32,8 +32,8 @@ $ pip install Flask
   - Adicionar arquivo [.travis.yml](https://pastebin.com/2k3Mh5GT)
   - Adicionar os arquivos criados e dar push no repositório
 
-<p align="center>
-  <img src="https://i.imgur.com/VRgxeAR.png" height="100px" />
+<p align="center">
+  <img src="https://i.imgur.com/VRgxeAR.png" heigh="100px" />
 </p>
 
 - Heroku
