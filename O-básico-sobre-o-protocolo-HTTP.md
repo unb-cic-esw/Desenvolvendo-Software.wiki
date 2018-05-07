@@ -33,10 +33,38 @@ O protocolo HTTP define uma série de Métodos de Requisição responsáveis por
 Quando você faz o cria uma aplicação, ela pode fazer requisição para outras APIs. O método de requisição HTTP é definido na criação da requisição HTTP. Existem outros métodos, mas os mais interessantes para agora começo são:
 
 ### GET
-O Método GET é utilizado para solicitar uma representação de um recurso específico, Requisições utilizando o Método GET devem retornar apenas dados.
+O Método GET é utilizado para solicitar uma representação de um recurso específico, requisições utilizando o Método GET devem retornar apenas dados. E.g. : 
+
+```python
+>>> import requests
+>>>
+>>> response = requests.get('http://httpbin.org/ip')
+>>> response.content
+b'{\n  "origin": "189.6.17.123"\n}\n'
+```
+
+#### Usando GET para passar parâmetros pela URL
+
+```python
+>>> import requests
+>>>
+>>> payload = {'key1': 'value1', 'key2': ['value2', 'value3']}
+>>>
+>>> response = requests.get('http://httpbin.org/get', params=payload)
+>>> print(response.url)
+http://httpbin.org/get?key1=value1&key2=value2&key2=value3
+```
 
 ### POST
-O Método POST é utilizado para submeter uma entidade a um recurso específico, às vezes causando uma mudança no estado do recurso ou solicitando alterações do lado do servidor.
+O Método POST é utilizado para submeter uma entidade a um recurso específico, às vezes causando uma mudança no estado do recurso ou solicitando alterações do lado do servidor. E.g. :
+
+```python
+>>> import requests
+>>>
+>>> response = requests.post('http://httpbin.org/post', data={'key': '123'})
+>>> response.content
+b'{\n  "args": {}, \n  "data": "", \n  "files": {}, \n  "form": {\n    "key": "123"\n  }, \n  "headers": {\n    "Accept": "*/*", \n    "Accept-Encoding": "gzip, deflate", \n    "Connection": "close", \n    "Content-Length": "7", \n    "Content-Type": "application/x-www-form-urlencoded", \n    "Host": "httpbin.org", \n    "User-Agent": "python-requests/2.18.4"\n  }, \n  "json": null, \n  "origin": "189.6.17.123", \n  "url": "http://httpbin.org/post"\n}\n'
+```
 
 ### PUT
 O Método PUT substitui todas as atuais representações de seu recurso alvo pela carga de dados da requisição.
