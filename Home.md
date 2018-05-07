@@ -14,5 +14,7 @@ Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis 
   * [O que é deploy contínuo?](cd)
   * [Heroku](heroku)
 * <b>API Rest</b>
+  * [Protocolo HTTP e requisições GET/POST](o-básico-sobre-o-protocolo-HTTP)
   * [O que é API Rest?](api-rest)
-  * [Protocolo HTTP e requisições GET/POST](O-básico-sobre-o-protocolo-HTTP)
+* <b>Guia de API Rest para servir Data Vis</b>
+  * [Iniciar ferramentas](iniciar-ferramentas)
