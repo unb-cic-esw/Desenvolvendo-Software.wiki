@@ -37,3 +37,48 @@ def actor_name(actor_name):
 def actor_name_json(actor_name):
     return jsonify({'actor_name' : actor_name})
 ```
+- Se testes passarem enviar deploy para Heroku
+```bash
+$  git push heroku branchlocal:master
+```
+- Se build no Heroku passar, adicionar os seguintes testes no arquivo ```test_heroku.py```:
+```python
+    import json
+
+    def test_get_actor_name_example(self):
+        # Envia uma requisição HTTP GET para a aplicação
+        result = requests.get(
+                    'https://appname.herokuapp.com/actor/example')
+
+        self.assertEqual(result.content.decode("utf-8") , "actor name : example")
+
+    def test_get_actor_name_json_example(self):
+        # Envia uma requisição HTTP GET para a aplicação
+        result = requests.get(
+              'https://appname.herokuapp.com/actorjson/example')
+        r = json.loads(result.content.decode('utf8'))
+
+        self.assertEqual(r , {'actor_name' : 'example'})
+
+```
+- Se os testes passarem então parabéns você criou sua primeira API Rest com deploy no Heroku.
+
+Para melhorar a experiência de desenvolver um software ágil, tente escrever um pipeline no Travis para fazer integração contínua e deploy contínuo na aplicação criada no Heroku, e.g. no arquivo ```.travis.yml``` : 
+
+```
+language: python
+python:
+  - "3.6"
+# command to install dependencies
+install:
+  - pip install -r requirements.txt
+# command to run tests
+script:
+  - python -m unittest discover tests
+deploy:
+  provider: heroku
+  api_key: $HEROKU_KEY
+  app: appname
+  on:
+    branch: master
+```
