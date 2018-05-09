@@ -1,4 +1,4 @@
-Bem vindas(os) a wiki da matéria de Engenharia de Software UnB 2018, ministrada por [Cláudia Melo](https://www.linkedin.com/in/claudiamelo/).
+Bem vindas(os) a wiki da matéria de Engenharia de Software UnB 2018, ministrada por [Claudia Melo](http://claudiamelo.org/).
 
 Sumário
 -------
