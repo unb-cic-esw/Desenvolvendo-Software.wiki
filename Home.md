@@ -20,6 +20,7 @@ Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis 
 * opção 1) post sobre Guia definitivo para organizar meu ambiente Python
 * opção 2) [tutorial passo a passo em vários sistemas operacionais](https://tutorial.djangogirls.org/pt/python_installation/) 
 * sobre ambiente virtual (o tal virtualenv): [no começo da intro de instalação Django tem um bom tutorial](https://tutorial.djangogirls.org/pt/django_installation) (mas não precisam aprender django agora)
+* Teste de unidade em python, artigo [Dr. Dobbs](http://www.drdobbs.com/testing/unit-testing-with-python/240165163#)
 
 ### Aprenda python
 * Aprendam as estruturas básicas de programação em Python:
