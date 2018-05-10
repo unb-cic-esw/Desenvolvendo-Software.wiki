@@ -16,6 +16,7 @@ Falando de maneira mais simples, o REST consiste em **princípios que, quando se
 
 O REST ignora os detalhes da implementação de componente e a sintaxe de protocolo com o objetivo de focar nos papéis dos componentes, nas restrições sobre sua interação com outros componentes e na sua interpretação de elementos de dados significantes.
 
+**Quer ver o conceito em imagens?** Dê uma olhada [nesta apresentação sobre REST](https://pt.slideshare.net/sergiorjunior/rest-teoria-e-pratica).
 
 # Princípios para implementar uma API REST
 
@@ -36,7 +37,7 @@ A identificação do recurso deve ser feita utilizando-se o conceito de URI (Uni
 * http://servicorest.com.br/clientes/57;
 * http://servicorest.com.br/vendas.
 
-As URI’s são a interface de utilização dos seus serviços e funcionam como um **contrato** que será utilizado pelos clientes para acessá-los. Vejamos agora algumas boas práticas no uso de URI’s.
+As URI’s são a interface de utilização dos seus serviços e funcionam como um **contrato** que será utilizado pelos clientes para acessá-los. Vejamos agora **algumas boas práticas no uso de URI’s**.
 
 ## Utilize URI’s legíveis
 
@@ -66,7 +67,7 @@ Portanto, evite definir URI’s que contenham a operação a ser realizada em um
 
 É comum que um serviço REST suporte múltiplos formatos para representar seus recursos, tais como XML, JSON e HTML. A informação sobre qual o formato desejado por um cliente ao consultar um serviço REST deve ser feita via Content Negotiation, conforme será mostrado mais adiante.
 
-Portanto, evite definir URI’s que contenham o formato desejado de um recurso, tais como:
+Portanto, _evite definir URI’s que contenham o formato desejado de um recurso_, tais como:
 
 * http://servicorest.com.br/produtos/xml;
 * http://servicorest.com.br/clientes/112?formato=json.
