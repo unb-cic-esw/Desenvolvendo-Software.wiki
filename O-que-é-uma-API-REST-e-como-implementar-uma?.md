@@ -1,16 +1,21 @@
 # O que é uma API?
 
-O acrônimo API que provém do inglês Application Programming Interface (Interface de Programação de Aplicações), 
+O acrônimo API que provém do inglês _Application Programming Interface_ (Interface de Programação de Aplicações), 
 trata-se de um conjunto de rotinas e padrões estabelecidos e documentados por uma aplicação A, para que outras aplicações consigam utilizar as funcionalidades desta aplicação A, sem precisar conhecer detalhes da implementação do software.
 
 Basicamente uma aplicação oferece serviços através de uma interface com a qual podemos interagir sem precisar saber dos detalhes de implementação daquela aplicação. 
 
+![Como uma API abstrai as informações do lado Servidor para o mundo Cliente (website, apps etc)](http://diy-visualpedia.s3.amazonaws.com/API-diagram-02.png)
+
 **Exemplos de API:** [Instagram](https://instagram.com/developer/), [Spotify](https://beta.developer.spotify.com/), [Google Maps](https://developers.google.com/maps/), etc.
 
 # O que é REST?
-REST ou Representational State Transfer (Transferência de Estado Representacional) é um modelo utilizado para se projetar arquiteturas de software distribuído, baseadas em comunicação via rede, proposto por Roy Fielding, um dos principais criadores do protocolo HTTP, em sua [tese de doutorado](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) e que foi adotado como o modelo a ser utilizado na evolução da arquitetura do protocolo HTTP.
+REST ou _Representational State Transfer_ (Transferência de Estado Representacional) é um modelo utilizado para se projetar arquiteturas de software distribuído, baseadas em comunicação via rede, proposto por Roy Fielding, um dos principais criadores do protocolo HTTP, em sua [tese de doutorado](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) e que foi adotado como o modelo a ser utilizado na evolução da arquitetura do protocolo HTTP. Assim, REST foi adotado e definido oficialmente pela W3C.
 
-Falando de maneira mais simples, o REST consiste em princípios que, quando seguidos, permitem a criação de um projeto com interfaces bem definidas, o que, por exemplo, permite que aplicações se comuniquem de maneira mais fácil.
+Falando de maneira mais simples, o REST consiste em **princípios que, quando seguidos, permitem a criação de um projeto com interfaces bem definidas**, o que, por exemplo, permite que **aplicações se comuniquem de maneira mais fácil**.
+
+O REST ignora os detalhes da implementação de componente e a sintaxe de protocolo com o objetivo de focar nos papéis dos componentes, nas restrições sobre sua interação com outros componentes e na sua interpretação de elementos de dados significantes.
+
 
 # Princípios para implementar uma API REST
 
