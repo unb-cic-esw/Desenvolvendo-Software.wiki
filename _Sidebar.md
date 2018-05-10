@@ -1,5 +1,6 @@
 * <b>Página Principal</b>
   * [Wiki do curso](https://github.com/unb-cic-esw/Desenvolvendo-Software/wiki)
+* <b>[Métricas de Software](M%C3%A9tricas-de-software)</b>
 * <b>CI (Continuous integration)</b> 
   * [O que é integração contínua?](ci) [TODO]
 * <b>CD (Continuous deployment)</b>
