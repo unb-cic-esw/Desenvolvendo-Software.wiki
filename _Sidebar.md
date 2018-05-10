@@ -1,5 +1,5 @@
-* <b>Engenharia de Software</b>
-  * [Wiki do curso](wiki-do-curso)
+* <b>Página Principal</b>
+  * [Wiki do curso](wiki)
 * <b>CI (Continuous integration)</b> 
   * [O que é integração contínua?](ci) [TODO]
 * <b>CD (Continuous deployment)</b>
