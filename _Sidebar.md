@@ -1,5 +1,5 @@
 * <b>Página Principal</b>
-  * [Wiki do curso](wiki)
+  * [Wiki do curso](https://github.com/unb-cic-esw/Desenvolvendo-Software/wiki)
 * <b>CI (Continuous integration)</b> 
   * [O que é integração contínua?](ci) [TODO]
 * <b>CD (Continuous deployment)</b>
