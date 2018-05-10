@@ -37,7 +37,7 @@ Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis 
 ## Design e Arquitetura 
 ### API Rest
   * [Protocolo HTTP e requisições GET/POST](o-básico-sobre-o-protocolo-HTTP)
-  * [O que é API Rest?](api-rest)
+  * [O que é API Rest e como implementar uma?](O-que-%C3%A9-uma-API-REST-e-como-implementar-uma%3F)
 
 ### Guia de API Rest para servir Data Viz
   * [Iniciar ferramentas](iniciar-ferramentas)
