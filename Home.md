@@ -44,7 +44,7 @@ Avaliação dos times (80%) + Avaliação individual (20%). A avaliação indivi
 * Documentação clara, objetiva, conduzindo qualquer pessoa a montar o ambiente corretamente e contribuir com o projeto? (ver detalhes na próxima seção).
 
 ### Individual: Avaliação 360o
-Avaliação das pessoas do time sobre si mesmas e as demais. Será triangulada com a avaliação da docente. Utilizada para calibrar a nota final individual
+Avaliação das pessoas do time sobre si mesmas e as demais. Será triangulada com a avaliação da docente. Utilizada para calibrar a nota final individual. Preencher o [formulário](https://goo.gl/forms/L6x1NLlesPcLMftG2) até 19/06.
 ### Individual: Presença
 
 ## Critérios de Documentação do Projeto
