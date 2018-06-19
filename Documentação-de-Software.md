@@ -1,5 +1,7 @@
 # O que documentar neste projeto?
-Documentação em projetos/produtos digitais é importante para transferir conhecimento sobre o projeto. Nas próximas seções são descritos os requisitos de documentação dos projetos desta disciplina:
+Documentação em projetos/produtos digitais é importante para transferir conhecimento sobre o projeto. 
+Prazo para completarem a documentação: 26/06.
+Nas próximas seções são descritos os requisitos de documentação dos projetos desta disciplina:
 
 ## Código
 Sabemos que o principal artefato de um projeto é o código em si, afinal é ele que descreve o comportamento do sistema.  Quando falamos em código, estamos também falando do código de testes (a famosa malha de testes automatizados).
