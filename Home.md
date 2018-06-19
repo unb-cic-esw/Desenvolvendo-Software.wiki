@@ -15,6 +15,30 @@ Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis 
 |**Gerência de configuração ágil**|[Notas de aula](https://www.slideshare.net/hotpop/gerncia-de-configurao-gil)|**Links úteis:** <ul><li>[Manual completo em português do Git](https://git-scm.com/book/pt-br/v1/)</li><li>[15 minutos aprendendo git](https://try.github.io/levels/1/challenges/1)</li><li>[Tutorial desenvolvido por seus colegas da FGA](https://github.com/fga-gpp-mds/A-Disciplina/wiki/Git)</li></ul>|
 |**Testes ágeis**|[Notas de aula]()| **Links úteis:** <ul><li>[TechTalk: Como aprendi que testar software é importante, Prof. Dr. Maurício Aniche](http://www.mauricioaniche.com/talks/2018/unb.html)</li></ul> **Livros relacionados:** <ul><li>XUnit Test Patterns</li><li>Growing Object-Oriented Systems Guided by Tests.</li><li>Agile principles patterns and practices in C#</li></ul>|
 
+## Critérios de Pontuação
+### 1a etapa (15%)
+Infra-estrutura pronta para iniciar projeto?
+Equipe organizada para iniciar o projeto (ex: Tecnologia definida, pré-requisitos mínimos identificados, backlog inicial montado, área de trabalho montada)?
+### 2a etapa (20%)
+Planejamento/Comunicação Interna e Externa?
+Ambiente de versionamento/commits frequentes?
+Testes rodando e automatizados?
+Rodízio de pares?
+Pelo menos uma entrega para o cliente?
+### 3a etapa (65%) - Final
+Tracking atualizado?
+Integração contínua?
+Entregas frequentes?
+Cobertura dos testes?
+TDD experimentado e usado (ou não utilizado com boa justificativa)?
+PP experimentado e usado (ou não utilizado com boa justificativa)?
+Artefatos para garantir continuidade do projeto?
+Cliente satisfeito?
+Projeto (funcionalidades implementadas + manutenibilidade)
+
+## Critérios de Documentação do Projeto
+[Lista](https://github.com/unb-cic-esw/Desenvolvendo-Software/wiki/Documenta%C3%A7%C3%A3o-de-Software) de critérios de documentação que serão avaliados como parte da 3a etapa.
+
 ## Python
 ### Montando o seu ambiente para começar a desenvolver em Python:
 * opção 1) post sobre Guia definitivo para organizar meu ambiente Python
