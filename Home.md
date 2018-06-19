@@ -14,9 +14,13 @@ Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis 
 |**Requisitos ágeis**|[Notas de aula](https://www.slideshare.net/hotpop/requisitos-geis-parte-1)|User Stories Applied; Mike Cohn.
 Agile Estimating and Planning; Mike Cohn|
 |**Gerência de configuração ágil**|[Notas de aula](https://www.slideshare.net/hotpop/gerncia-de-configurao-gil)|**Links úteis:** <ul><li>[Manual completo em português do Git](https://git-scm.com/book/pt-br/v1/)</li><li>[15 minutos aprendendo git](https://try.github.io/levels/1/challenges/1)</li><li>[Tutorial desenvolvido por seus colegas da FGA](https://github.com/fga-gpp-mds/A-Disciplina/wiki/Git)</li></ul>|
-|**Testes ágeis**|[Notas de aula](https://www.slideshare.net/hotpop/introduo-qualidade-e-testes-geis-de-software)| **Links úteis:** <ul><li>[TechTalk: Como aprendi que testar software é importante, Prof. Dr. Maurício Aniche](http://www.mauricioaniche.com/talks/2018/unb.html)</li></ul> **Livros relacionados:** <ul><li>XUnit Test Patterns</li><li>Growing Object-Oriented Systems Guided by Tests.</li><li>Agile principles patterns and practices in C#</li><li>Agile Testing; Lisa Crispin, Janet Gregory</li>
-<li>More Agile Testing; Janet Gregory, Lisa Crispin</li>
-<li>Testing Extreme Programming by Lisa Crispin</li></ul>|
+|**Testes ágeis**|[Notas de aula](https://www.slideshare.net/hotpop/introduo-qualidade-e-testes-geis-de-software)| **Links úteis:** <ul><li>[TechTalk: Como aprendi que testar software é importante, Prof. Dr. Maurício Aniche](http://www.mauricioaniche.com/talks/2018/unb.html)</li></ul> **Livros relacionados:** 
+<ul><li>XUnit Test Patterns</li>
+<li>Growing Object-Oriented Systems Guided by Tests.</li>
+<li>Agile principles patterns and practices in C#.</li>
+<li>Agile Testing; Lisa Crispin, Janet Gregory.</li>
+<li>More Agile Testing; Janet Gregory, Lisa Crispin.</li>
+<li>Testing Extreme Programming by Lisa Crispin</li>.</ul>|
 
 ## Avaliação 
 Avaliação dos times (80%) + Avaliação individual (20%). A avaliação individual calibrará a avaliação de times. 
