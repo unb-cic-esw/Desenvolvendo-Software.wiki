@@ -3,9 +3,8 @@ Documentação em projetos/produtos digitais é importante para transferir conhe
 
 ## Código
 Sabemos que o principal artefato de um projeto é o código em si, afinal é ele que descreve o comportamento do sistema.  Quando falamos em código, estamos também falando do código de testes (a famosa malha de testes automatizados).
-https://www.martinfowler.com/bliki/CodeAsDocumentation.html
 
-Código bem escrito é documentação. Isso é o principal. Design bem feito reflete-se em código claro, portanto também é documentação. Código de teste de unidade, de teste de integração, de teste de aceitação etc, também é documentação. 
+Código [bem escrito é documentação](https://www.martinfowler.com/bliki/CodeAsDocumentation.html). Isso é o principal. Design bem feito reflete-se em código claro, portanto também é documentação. Código de teste de unidade, de teste de integração, de teste de aceitação etc, também é documentação. 
 
 Documentação dentro do código pode ser relevante em alguns pontos do sistema.
 
