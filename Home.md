@@ -43,6 +43,9 @@ Avaliação das pessoas do time sobre si mesmas e as demais. Será triangulada c
 ## Critérios de Documentação do Projeto
 [Lista](https://github.com/unb-cic-esw/Desenvolvendo-Software/wiki/Documenta%C3%A7%C3%A3o-de-Software) de critérios de documentação que serão avaliados como parte da 3a etapa.
 
+## Apresentações finais
+[Lista](https://github.com/unb-cic-esw/Desenvolvendo-Software/wiki/Apresenta%C3%A7%C3%B5es-finais) de itens recomendáveis para sua apresentação interna (21/06) e externa (26/06).
+
 ## Python
 ### Montando o seu ambiente para começar a desenvolver em Python:
 * opção 1) post sobre Guia definitivo para organizar meu ambiente Python
