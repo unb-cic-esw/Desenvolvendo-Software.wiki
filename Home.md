@@ -22,20 +22,27 @@ Avaliação dos times (80%) + Avaliação individual (20%). A avaliação indivi
 * Equipe organizada para iniciar o projeto (ex: Tecnologia definida, pré-requisitos mínimos identificados, backlog inicial montado, área de trabalho montada)?
 ### Time: 2a etapa (20%)
 * Planejamento/Comunicação Interna e Externa?
+* Histórias definidas, claras, concisas, entregam valor (INVEST)?
 * Ambiente de versionamento/commits frequentes?
 * Testes rodando e automatizados?
 * Rodízio de pares?
 * Pelo menos uma entrega para o cliente?
+* Showcase bem conduzido, claro, conciso?
 ### Time: 3a etapa (65%) - Final
+* Histórias definidas, claras, concisas, entregam valor (INVEST)?
 * Tracking atualizado?
-* Integração contínua?
+* Ambiente de versionamento/commits frequentes?
+* Testes rodando e automatizados?
+* Integração contínua? 
 * Entregas frequentes?
 * Cobertura dos testes?
 * TDD experimentado e usado (ou não utilizado com boa justificativa)?
 * PP experimentado e usado (ou não utilizado com boa justificativa)?
 * Artefatos para garantir continuidade do projeto?
 * Cliente satisfeito?
-* Projeto (funcionalidades implementadas + manutenibilidade).
+* Showcase do Projeto bem conduzido (funcionalidades implementadas + repasse para evolução futura)? (ver detalhes na próxima seção).
+* Documentação clara, objetiva, conduzindo qualquer pessoa a montar o ambiente corretamente e contribuir com o projeto? (ver detalhes na próxima seção).
+
 ### Individual: Avaliação 360o
 Avaliação das pessoas do time sobre si mesmas e as demais. Será triangulada com a avaliação da docente. Utilizada para calibrar a nota final individual
 ### Individual: Presença
