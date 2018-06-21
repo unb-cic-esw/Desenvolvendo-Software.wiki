@@ -21,8 +21,17 @@
 
 
 # Apresentação externa (para clientes e professora) - 26/06
-* Foco em apresentar o produto: Elevator Pitch.
+* Foco em apresentar o produto: 
+** Cenário da vida real, problemas existentes, relação com a rede social do seu produto. Conte uma história!
+** Elevator Pitch (não fazer uma tabela com o pitch, você pode dividir o conteúdo em slides diferentes)
+** Explicar o que é uma API é um desafio interessante, veja o exemplo abaixo com dicas.
 * Visão geral da solução, do ponto de vista do cliente. 
-* Como usar o produto (telas + exemplos de uso interessantes).
-* Grau de qualidade das funcionalidades, onde têm mais segurança que a funcionalidade está redonda. O que não funciona bem?
-* Como evoluir o produto (que requisitos de sistema, de perfil, documentação disponível, acesso a servidores etc)? 
+* Como usar o produto - DEMO! Telas + exemplos de uso interessantes que demonstram todas as potencialidades (ou seja, escolha bem os exemplos).
+* Grau de qualidade das funcionalidades, onde têm mais segurança que a funcionalidade está redonda. O que ainda não funciona bem?
+* Como evoluir o produto (que requisitos de sistema, de perfil, documentação disponível, acesso a servidores etc)?
+* Agradecer a parceria com o cliente :) 
+
+Ensaiar é chave!
+
+* Exemplo de pitches de APIs:
+** Pitch (em alemão) de uma API, dá pra ver bem a [apresentação](https://medium.com/@amancio.bouza/api-product-pitch-for-everybody-3b7f1493adca) no vídeo!
