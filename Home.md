@@ -5,6 +5,11 @@ Sumário
 Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis para utilizar durante o desenvolvimento de software ágil.
 Curiosa/o para ver um pouco do curso? Veja as [fotos](https://photos.app.goo.gl/RcyPAbzDgRqfq6jH9)!
 
+Nosso objetivo é aprender Engenharia de Software e Agilidade entregando software funcionando para um cliente real. Isso é possível usando uma estratégia que combina teoria e prática na medida certa, sempre respeitando o ritmo de aprendizagem turma e do cliente. 
+
+Clientes:
+* 2018/01: [Observatório das eleições 2018, Resocie, IPOL-UnB](https://resocie.github.io/). [Lista de times](https://github.com/unb-cic-esw). 
+
 # Tópicos 
 |Tópico| Conteúdo| Links interessantes | 
 |--|--|--|
