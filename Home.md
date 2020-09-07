@@ -1,8 +1,7 @@
-Bem vindas(os) a wiki da matéria de Engenharia de Software UnB 2018, ministrada por [Claudia Melo](http://claudiamelo.org/).
+Bem-vindas(os) à wiki de Engenharia de Software, Universidade de Brasília (UnB), ministrada por [Claudia Melo](http://claudiamelo.org/). Esta edição aconteceu em 2018 e é baseada na minha experiência como profissional na indústria e pesquisadora na área, além do curso ministrado no IME-USP desde 2001.
 
 Sumário
 -------
-
 Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis para utilizar durante o desenvolvimento de software ágil.
 
 # Tópicos 
