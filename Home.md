@@ -3,7 +3,7 @@ Bem-vindas(os) à wiki de Engenharia de Software, Universidade de Brasília (UnB
 Sumário
 -------
 Este sumário contém algumas dicas de ferramentas, conceitos e métodos úteis para utilizar durante o desenvolvimento de software ágil.
-Curiosa/o para ver um pouco do curso? Veja as [fotos](https://photos.app.goo.gl/RcyPAbzDgRqfq6jH9).
+Curiosa/o para ver um pouco do curso? Veja as [fotos](https://photos.app.goo.gl/RcyPAbzDgRqfq6jH9)!
 
 # Tópicos 
 |Tópico| Conteúdo| Links interessantes | 
